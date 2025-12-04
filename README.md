@@ -94,7 +94,6 @@ Sou movido por desafios complexos e por transformar ideias em sistemas funcionai
 
 * **WhatsApp:** 11 98804-5139
 * **E-mail:** [contato@devbarreto.com](mailto:contato@devbarreto.com)
-* **LinkedIn:** (adicione quando quiser que eu escrevo a sua bio lá também)
 
 ---
 
