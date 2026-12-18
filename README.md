@@ -1,33 +1,42 @@
-# Iago Barreto — Fundador & CEO na AXION Enterprise
+# Iago Barreto — Desenvolvedor Full-Stack & AI Builder
 
-Desenvolvedor full-stack e product builder em São Paulo. Construo **automação comercial e IA aplicada** para pequenos negócios: atendimento e vendas pelo WhatsApp, cobrança Pix, CRM e operação digital de ponta a ponta.
+Desenvolvedor full-stack (React, Node.js, TypeScript) em São Paulo, focado em **agentes de IA, chatbots e automação de atendimento e vendas no WhatsApp**, com integração a Pix e CRM. Fundador da **AXION Enterprise**, onde construo e opero produtos próprios do código à implantação.
 
-## O que estou construindo — AXION Enterprise
+**Disponível para vaga full-stack / AI builder / automação com IA (júnior a pleno, conforme escopo) — remoto ou híbrido em São Paulo.**
 
-- **AXION Flow** — atendimento e vendas pelo WhatsApp com IA e CRM: o negócio responde, qualifica e vende sem depender de alguém grudado no celular.
-- **AXION Pay** — Pix, cartão e recorrência para cobrar sem fricção.
-- **AXION Work** — plataforma que conecta empresas e freelancers de tecnologia.
-- **AXION PDV** — ponto de venda e gestão para operação física integrada ao digital.
+## Em produção agora — AXION Enterprise
 
-Produto, código e operação na mesma mão: arquitetura, frontend, backend, integrações, deploy e vendas B2B.
+| Produto | O que resolve | Stack |
+|---|---|---|
+| **AXION Flow** | Atendimento e vendas automatizados no WhatsApp com agentes de IA e CRM | TypeScript, Node.js, APIs, WhatsApp Business |
+| **AXION Pay** | Cobrança Pix, cartão e recorrência integrada à conversa | Node.js, APIs de pagamento, webhooks |
+| **AXION Work** | Plataforma que conecta empresas e freelancers de tecnologia | React, Node.js, SaaS |
+| **AXION PDV** | Ponto de venda e gestão para operação física integrada ao digital | React, Electron, Node.js |
 
-## Case — Anne & Tom
+## Case — Anne & Tom (pizzaria real, em operação)
 
-Sistema completo para uma pizzaria real, construído e operado em produção:
+Sistema completo construído e operado em produção:
 
-- Site React com cardápio dinâmico, checkout e pedidos
+- [Site React](https://github.com/iaguu/anne-tom-react-site) com cardápio dinâmico, checkout e pedidos
+- [App do cliente](https://github.com/iaguu/anne-tom-react-app-cliente) (PWA/WebView)
 - PDV desktop (Electron) com caixa, impressão e gestão de pedidos
 - API Node.js/Express ligando web, desktop e mobile
-- App do cliente (PWA/WebView) e fluxo de entrega
+
+## Outros projetos
+
+- [axion-sdk-library](https://github.com/iaguu/axion-sdk-library) — SDK/biblioteca de integrações da AXION
+- [Luna-Personal-IA](https://github.com/iaguu/Luna-Personal-IA) — interface de assistente pessoal com IA
+- [bb-agencia-hub](https://github.com/iaguu/bb-agencia-hub) — hub operacional e automação comercial
+- [scan-stock](https://github.com/iaguu/scan-stock) — app Expo/React Native de código de barras e lista de compras
 
 ## Stack
 
 - **Frontend:** React, TypeScript/JavaScript, Vite, React Native/Expo, Electron
 - **Backend:** Node.js, Express, APIs REST, webhooks, autenticação JWT
-- **IA & automação:** agentes de IA aplicados a atendimento/vendas, automação comercial, integrações com WhatsApp Business
-- **Pagamentos:** Pix, cartão, recorrência, split e conciliação
-- **Infra:** Cloud/VPS, Docker, deploy e monitoramento de serviços em produção
-- **Produto:** CRM, PDV, dashboards operacionais, UX para fluxo de trabalho real
+- **IA & automação:** agentes de IA, IA generativa aplicada, chatbots, automação comercial e de processos
+- **Pagamentos:** Pix, cartão, recorrência e conciliação
+- **Infra:** cloud/VPS, Docker, deploy e monitoramento em produção
+- **Produto:** CRM, PDV, SaaS, dashboards operacionais
 
 ## Como eu trabalho
 
@@ -36,6 +45,8 @@ Transformo operação real em plataforma: entendo o processo do negócio, constr
 ## Contato
 
 - **LinkedIn:** https://www.linkedin.com/in/iaguu/
-- **Site:** https://devbarreto.com
 - **AXION:** https://axionenterprise.cloud
-- **E-mail:** contato@devbarreto.com
+
+---
+
+*EN summary: Full-stack developer & AI builder based in São Paulo, Brazil. I build AI agents, chatbots and WhatsApp sales/support automation with React, Node.js and TypeScript, integrated with Pix payments and CRM. Founder of AXION Enterprise. Open to full-stack / AI automation roles (remote or hybrid in São Paulo).*
