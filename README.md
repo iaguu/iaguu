@@ -1,6 +1,14 @@
 <div align="center">
 
-# Iago Barreto
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=180&section=header&text=Iago%20Barreto&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Builder%20%C2%B7%20Cloud%20%26%20DevOps%20%C2%B7%20LLM%20em%20GPU&descAlignY=58&descSize=16" alt="Iago Barreto — Full-Stack & AI Builder" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Agentes+de+IA+e+automa%C3%A7%C3%A3o+no+WhatsApp;Pix%2C+CRM+e+produtos+em+produ%C3%A7%C3%A3o;Azure%2C+Oracle%2C+AWS+e+Cloudflare;LLM+privado+rodando+em+GPU" alt="Especialidades" />
+
+</div>
+
+<div align="center">
+
+## Iago Barreto
 ### Desenvolvedor Full-Stack & AI Builder
 
 **Agentes de IA · Automação comercial no WhatsApp · Pix & CRM · Cloud & DevOps · LLM privado em GPU**
@@ -32,6 +40,13 @@ Construo e opero a **AXION Enterprise** de ponta a ponta: produto, código, infr
 Sistema completo construído e operado em produção: site React com cardápio dinâmico e checkout, app do cliente (PWA/WebView), PDV desktop com caixa e impressão, e API Node.js/Express ligando web, desktop e mobile.
 
 ## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,react,nodejs,express,vite,postgres,redis,docker,linux,azure,aws,cloudflare,git,githubactions&perline=8" alt="Stack principal" />
+
+</div>
+
 
 **Linguagens & frameworks**
 
@@ -81,6 +96,18 @@ Sistema completo construído e operado em produção: site React com cardápio d
 - **QA:** testes automatizados, Playwright desktop e mobile, QA visual com screenshot, fluxo crítico testado em produção
 - **Segurança:** gestão de segredos, hardening de servidor, firewall, TLS, controle de acesso e auditoria
 
+
+## GitHub em números
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=iaguu&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iaguu&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=iaguu&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
+
+</div>
+
 ## Como eu trabalho
 
 Transformo operação real em plataforma: entendo o processo do negócio, construo o sistema inteiro — UI, API, banco, deploy, monitoramento — e coloco pra rodar com gente de verdade usando. Software que entra na operação, não protótipo eterno.
@@ -88,3 +115,9 @@ Transformo operação real em plataforma: entendo o processo do negócio, constr
 ---
 
 *EN summary: Full-stack developer & AI builder based in São Paulo, Brazil. I build and operate AI agents, WhatsApp sales/support automation, Pix payments and CRM — plus the infrastructure behind them: Azure, Oracle Cloud, AWS and Cloudflare, Linux VPS, Docker, DevOps, automated QA (Playwright), Python, and private/self-hosted LLM inference on GPU. Founder of AXION Enterprise. Open to full-stack / AI automation roles (remote or hybrid in São Paulo).*
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer" alt="" />
+
+</div>
