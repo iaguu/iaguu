@@ -1,105 +1,41 @@
+# Iago Barreto — Fundador & CEO na AXION Enterprise
 
-# 🚀 Iago Barreto — Full-Stack Developer & Product Builder
+Desenvolvedor full-stack e product builder em São Paulo. Construo **automação comercial e IA aplicada** para pequenos negócios: atendimento e vendas pelo WhatsApp, cobrança Pix, CRM e operação digital de ponta a ponta.
 
-Sou um desenvolvedor focado em **criar soluções completas**, unindo **frontend, backend, mobile, APIs, automações**, experiência do usuário e visão de produto. Trabalho com desenvolvimento moderno usando **JavaScript/TypeScript**, com forte domínio em **React, React Native/Expo, Node.js, Electron, Vite, Express, SCSS**, além de integrações com **gateways de pagamento**, sistemas externos e infraestrutura leve.
+## O que estou construindo — AXION Enterprise
 
-Atuo construindo sistemas do zero, desde a **arquitetura**, **UI/UX**, **backend**, **banco de dados**, **deploy**, até **otimizações de produto e negócio**. Minha especialidade é transformar operações reais em **plataformas robustas, rápidas e eficientes**.
+- **AXION Flow** — atendimento e vendas pelo WhatsApp com IA e CRM: o negócio responde, qualifica e vende sem depender de alguém grudado no celular.
+- **AXION Pay** — Pix, cartão e recorrência para cobrar sem fricção.
+- **AXION Work** — plataforma que conecta empresas e freelancers de tecnologia.
+- **AXION PDV** — ponto de venda e gestão para operação física integrada ao digital.
 
----
+Produto, código e operação na mesma mão: arquitetura, frontend, backend, integrações, deploy e vendas B2B.
 
-## 🧩 Principais Habilidades
+## Case — Anne & Tom
 
-### **Frontend**
+Sistema completo para uma pizzaria real, construído e operado em produção:
 
-* React, Vite, SPA/MPA, React Router
-* SCSS, Styled Components, Tailwind, UI design moderno
-* Componentização avançada, Atomic Design
-* Integração com APIs REST e WebSockets
-* Dashboard e sistemas internos (PDV, CRM, Order Management)
+- Site React com cardápio dinâmico, checkout e pedidos
+- PDV desktop (Electron) com caixa, impressão e gestão de pedidos
+- API Node.js/Express ligando web, desktop e mobile
+- App do cliente (PWA/WebView) e fluxo de entrega
 
-### **Backend**
+## Stack
 
-* Node.js, Express, API REST
-* Autenticação JWT
-* Arquitetura limpa e modular
-* Middlewares, versionamento, logs
-* Integração com bancos JSON, SQLite, MySQL
+- **Frontend:** React, TypeScript/JavaScript, Vite, React Native/Expo, Electron
+- **Backend:** Node.js, Express, APIs REST, webhooks, autenticação JWT
+- **IA & automação:** agentes de IA aplicados a atendimento/vendas, automação comercial, integrações com WhatsApp Business
+- **Pagamentos:** Pix, cartão, recorrência, split e conciliação
+- **Infra:** Cloud/VPS, Docker, deploy e monitoramento de serviços em produção
+- **Produto:** CRM, PDV, dashboards operacionais, UX para fluxo de trabalho real
 
-### **Mobile**
+## Como eu trabalho
 
-* React Native + Expo
-* WebView apps, QR Code, integração com GPS e sensores
-* Publicação Android (.apk)
-* Apps para logística, entregas e rastreamento
+Transformo operação real em plataforma: entendo o processo do negócio, construo o sistema inteiro (UI, API, banco, deploy) e coloco para rodar com gente de verdade usando. Sem protótipo eterno — software que entra na operação.
 
-### **Sistemas Desktop (Electron)**
+## Contato
 
-* Desenvolvimento de aplicativos para Windows
-* IPC, Preload, persistência de dados local
-* POS/PDV completos com conexão via API
-
-### **DevOps / Infra**
-
-* Deploy com ngrok, PM2, hospedagem híbrida
-* Integração web ↔ desktop via tunneling
-* Automação de rotinas e monitoramentos leves
-
-### **UI • UX • Product**
-
-* Design focado em fluxo operacional
-* Layouts profissionais para sistemas internos
-* Criação de interfaces para alta produtividade (PDV)
-* Prototipação, microinterações, responsividade
-
-### **Marketing & Negócios**
-
-* Criação de banners, campanhas e fluxos comerciais
-* Conteúdos para redes sociais e promoções
-* Estratégias para delivery e operações gastronômicas
-
----
-
-## 🍕 Projetos em Destaque
-
-### **Anne & Tom – Sistema completo de pizzaria**
-
-Uma suíte completa para gestão de uma pizzaria moderna:
-
-* **Website React** com cardápio dinâmico, checkout e pedidos
-* **Sistema Desktop Electron** com:
-
-  * Caixa diário (auto-fechamento + PDF + impressão)
-  * Dashboard de vendas
-  * Gestão de pedidos com impressão silenciosa
-  * Cadastro de clientes com busca automática
-  * Estoque, produtos, categorias, configurações
-* **API Node.js/Express** para comunicação Web ←→ Desktop
-* **App Mobile (motoboy)** com:
-
-  * Leitura de QR Code
-  * Rastreamento em tempo real via GPS
-  * Atualização de status de entrega
-
-Tudo integrado em um **ecossistema único**, com sincronização, design profissional e fluxo contínuo de dados.
-
----
-
-## 🧠 Sobre mim
-
-Sou movido por desafios complexos e por transformar ideias em sistemas funcionais. Gosto de criar produtos completos — organizados, documentados, escaláveis e com interfaces funcionais. Desenvolvo sempre pensando em **performance**, **baixa complexidade**, **claro propósito** e **experiência do usuário**.
-
----
-
-## 📬 Contato
-
-* **WhatsApp:** 11 98804-5139
-* **E-mail:** [contato@devbarreto.com](mailto:contato@devbarreto.com)
-
----
-
-## 🔥 O que estou construindo agora
-
-* Evolução do ecossistema da pizzaria (dashboard avançado, insights, multiloja).
-* App de entregas com telemetria, GPS e QR-Code.
-* Ferramentas low-code para acelerar construção de sistemas comerciais.
-* Padrão de design próprio para interfaces PDV modernas (SCSS + React).
+- **LinkedIn:** https://www.linkedin.com/in/iaguu/
+- **Site:** https://devbarreto.com
+- **AXION:** https://axionenterprise.cloud
+- **E-mail:** contato@devbarreto.com
