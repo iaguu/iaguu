@@ -25,8 +25,6 @@ Sistema completo construído e operado em produção:
 ## Outros projetos
 
 - [axion-sdk-library](https://github.com/iaguu/axion-sdk-library) — SDK/biblioteca de integrações da AXION
-- [Luna-Personal-IA](https://github.com/iaguu/Luna-Personal-IA) — interface de assistente pessoal com IA
-- [bb-agencia-hub](https://github.com/iaguu/bb-agencia-hub) — hub operacional e automação comercial
 - [scan-stock](https://github.com/iaguu/scan-stock) — app Expo/React Native de código de barras e lista de compras
 
 ## Stack
