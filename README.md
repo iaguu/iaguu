@@ -1,6 +1,6 @@
 # Iago Barreto — Desenvolvedor Full-Stack & AI Builder
 
-Desenvolvedor full-stack (React, Node.js, TypeScript) em São Paulo, focado em **agentes de IA, chatbots e automação de atendimento e vendas no WhatsApp**, com integração a Pix e CRM. Fundador da **AXION Enterprise**, onde construo e opero produtos próprios do código à implantação.
+Desenvolvedor full-stack e AI builder em São Paulo. Construo e opero a **AXION Enterprise** de ponta a ponta: **agentes de IA e automação comercial no WhatsApp**, Pix e CRM, e toda a infraestrutura por trás — **cloud (Azure, Oracle Cloud, AWS, Cloudflare), VPS Linux, Docker, DevOps, QA automatizado e modelos LLM privados rodando em GPU**.
 
 **Disponível para vaga full-stack / AI builder / automação com IA (júnior a pleno, conforme escopo) — remoto ou híbrido em São Paulo.**
 
@@ -29,12 +29,17 @@ Sistema completo construído e operado em produção:
 
 ## Stack
 
-- **Frontend:** React, TypeScript/JavaScript, Vite, React Native/Expo, Electron
-- **Backend:** Node.js, Express, APIs REST, webhooks, autenticação JWT
-- **IA & automação:** agentes de IA, IA generativa aplicada, chatbots, automação comercial e de processos
-- **Pagamentos:** Pix, cartão, recorrência e conciliação
-- **Infra:** cloud/VPS, Docker, deploy e monitoramento em produção
-- **Produto:** CRM, PDV, SaaS, dashboards operacionais
+- **Frontend:** React, TypeScript/JavaScript, Vite, React Native/Expo, Electron, PWA
+- **Backend:** Node.js, Express, Python, APIs REST, webhooks, autenticação JWT/SSO, filas e workers
+- **IA & automação:** agentes de IA, IA generativa aplicada, chatbots, automação comercial e de processos, roteamento entre modelos, embeddings e busca semântica
+- **LLM privado / GPU:** configuração e operação de modelos locais e em GPU (inferência própria, embeddings, self-hosted LLM), ajuste de contexto, cache e fallback entre provedores
+- **Pagamentos:** Pix, cartão, recorrência, split, payout e conciliação
+- **Cloud:** Microsoft Azure, Oracle Cloud, AWS, Cloudflare (Workers, DNS, CDN, R2), Vercel, Neon/PostgreSQL serverless
+- **Infra & DevOps:** VPS Linux (Debian), Docker e Docker Compose, systemd, Nginx/Caddy, Tailscale/VPN, SSH, deploy com backup e rollback, CI/CD, observabilidade, healthchecks, logs e alertas
+- **Dados:** PostgreSQL, SQLite, Redis, modelagem, migrações, backup cifrado e restore testado
+- **QA & qualidade:** testes automatizados, Playwright (desktop e mobile), QA visual com screenshot, testes de integração e de fluxo crítico em produção
+- **Segurança:** gestão de segredos e cofre de credenciais, hardening de servidor, firewall, TLS, controle de acesso e auditoria
+- **Produto:** CRM, PDV, SaaS multi-tenant, dashboards operacionais, billing e onboarding
 
 ## Como eu trabalho
 
@@ -47,4 +52,4 @@ Transformo operação real em plataforma: entendo o processo do negócio, constr
 
 ---
 
-*EN summary: Full-stack developer & AI builder based in São Paulo, Brazil. I build AI agents, chatbots and WhatsApp sales/support automation with React, Node.js and TypeScript, integrated with Pix payments and CRM. Founder of AXION Enterprise. Open to full-stack / AI automation roles (remote or hybrid in São Paulo).*
+*EN summary: Full-stack developer & AI builder based in São Paulo, Brazil. I build and operate AI agents, WhatsApp sales/support automation, Pix payments and CRM — plus the infrastructure behind them: Azure, Oracle Cloud, AWS and Cloudflare, Linux VPS, Docker, DevOps, automated QA (Playwright), Python, and private/self-hosted LLM inference on GPU. Founder of AXION Enterprise. Open to full-stack / AI automation roles (remote or hybrid in São Paulo).*
