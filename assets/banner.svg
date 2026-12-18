@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/><stop offset=".55" stop-color="#0B1226"/><stop offset="1" stop-color="#082F49"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="core" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ECFEFF"/><stop offset=".35" stop-color="#67E8F9"/><stop offset=".75" stop-color="#0284C7" stop-opacity=".55"/><stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#38BDF8" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <g stroke="#22D3EE" stroke-opacity=".35" fill="none">
+    <path d="M0 52 H300 L340 92 H560"/><path d="M1200 286 H900 L860 246 H640"/>
+    <path d="M0 300 H210 L250 260 H430"/><path d="M1200 40 H980 L940 80 H760"/>
+  </g>
+  <g fill="#22D3EE"><circle cx="300" cy="52" r="4"/><circle cx="900" cy="286" r="4"/><circle cx="210" cy="300" r="4"/><circle cx="980" cy="40" r="4"/></g>
+  <!-- arc reactor -->
+  <g transform="translate(1010 170)" filter="url(#glow)">
+    <circle r="118" fill="none" stroke="#164E63" stroke-width="2"/>
+    <g>
+      <circle r="104" fill="none" stroke="url(#neon)" stroke-width="5" stroke-dasharray="42 18" opacity=".9">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g>
+      <circle r="84" fill="none" stroke="#22D3EE" stroke-width="3" stroke-dasharray="10 14" opacity=".8">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="16s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <circle r="66" fill="none" stroke="#0EA5E9" stroke-width="10" stroke-opacity=".35"/>
+    <g fill="#A5F3FC">
+      <path d="M0 -58 L14 -30 H-14 Z"/><path d="M50 29 L20 26 L34 2 Z"/><path d="M-50 29 L-34 2 L-20 26 Z"/>
+      <path d="M50 -29 L34 -2 L20 -26 Z"/><path d="M-50 -29 L-20 -26 L-34 -2 Z"/><path d="M0 58 L-14 30 H14 Z"/>
+    </g>
+    <circle r="34" fill="url(#core)">
+      <animate attributeName="r" values="32;37;32" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="15" fill="#F0FDFF"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="64" y="86" fill="#67E8F9" font-size="17" letter-spacing="6">AXION ENTERPRISE · SYSTEM ONLINE</text>
+    <text x="60" y="158" fill="#F8FAFC" font-size="68" font-weight="800" letter-spacing="1">IAGO BARRETO</text>
+    <rect x="64" y="180" width="520" height="4" fill="url(#neon)"/>
+    <text x="64" y="222" fill="#BAE6FD" font-size="27" font-weight="600">Full-Stack &amp; AI Builder</text>
+    <text x="64" y="260" fill="#94A3B8" font-size="19">Agentes de IA · WhatsApp · Pix · CRM · Cloud · DevOps · LLM em GPU</text>
+    <g font-size="15" fill="#67E8F9">
+      <text x="64" y="304">▸ SÃO PAULO, BR</text><text x="250" y="304">▸ REMOTO / HÍBRIDO</text><text x="470" y="304">▸ PRODUÇÃO REAL</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#22D3EE" stroke-width="3">
+    <path d="M18 58 V18 H58"/><path d="M1142 18 H1182 V58"/><path d="M1182 282 V322 H1142"/><path d="M58 322 H18 V282"/>
+  </g>
+</svg>
